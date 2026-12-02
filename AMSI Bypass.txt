@@ -14,7 +14,7 @@ powershell.exe -Version 2.0
 ==============================================
 ==============================================
 
-Method 3:
+Method 3 (Reflection-based AMSI in-memory patching):
 Step 1
 function Q-Resolve {
     Param ($a1, $a2)
